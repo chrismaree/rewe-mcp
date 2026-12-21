@@ -1,3 +1,5 @@
+> **Archived (2026-12-21):** this repository is deprecated. The server code now lives in Chris's homelab monorepo at [`apps/rewe-mcp`](https://github.com/chrismaree/homelab/tree/master/apps/rewe-mcp) (including the `includeImages` change from the `include-images` branch) and is maintained there. This repository is read-only and kept for history.
+
 # 🛒 rewe-mcp
 
 **Mit Claude bei REWE einkaufen.** Ein selbst gehosteter [MCP](https://modelcontextprotocol.io)-Server für den REWE Onlineshop (Abhol- und Lieferservice). Claude oder ein anderer MCP-Client sucht damit Produkte, findet das günstigste pro Kilo, füllt den Warenkorb und kauft „das Übliche“ aus deiner Bestellhistorie nach.
